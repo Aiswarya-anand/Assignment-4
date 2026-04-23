@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aiswarya Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <nav class="navbar">
+      <h2 class="logo">Aiswarya</h2>
+
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://in.linkedin.com/" target="_blank">LinkedIn</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Self -->
+    <section class="self">
+      <div class="self-text">
+        <h1>Aiswarya Anand</h1>
+        <p>Web Developer | Logical Thinker</p>
+      </div>
+
+      <div class="self-img">
+        <figure>
+          <img src="./images/image.png" alt="Profile">
+          <figcaption align="center">Aiswarya Anand</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>Hello! I'm Aiswarya Anand, a passionate web developer who loves creating clean and user-friendly websites.
+        I enjoy learning new technologies and turning creative ideas into reality through code.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section">
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">Python</div>
+        <div class="card">Automation Testing</div>
+        <div class="card">Manual Testing</div>
+      </div>
+    </section>
+
+    <!-- PROJECT DOMAINS -->
+    <section class="section">
+      <h2>Project Domains</h2>
+
+      <div class="domains-grid">
+        <div class="domain-card">Test Management Tool</div>
+        <div class="domain-card">Health Care Management</div>
+        <div class="domain-card">Cloud Based Applications</div>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A simple and elegant personal portfolio.</p>
+          <a href="#">View Live</a>
+        </div>
+
+        <div class="project-card">
+          <h3>Automation Testing Framework</h3>
+          <p>Selenium-based automation testing framework.</p>
+          <a href="#">View GitHub</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>If you'd like to get in touch, feel free to fill out the form below:</p>
+
+      <form class="contact-form" action="#" method="get">
+
+        <fieldset style="border: 1.5px solid #1660898c; padding: 20px;">
+          <legend
+            style="font-size: 18px; font-weight: bold; color: white; background-color: #3dccda; padding: 5px 15px;">
+            Contact Details</legend>
+
+
+          <label for="name">Name:</label><br>
+          <!-- Text input for name -->
+          <input type="text" id="name" name="name" placeholder="Enter your name" pattern="^[a-zA-Z\s]+$"
+            required><br><br>
+
+          <label for="email">Email:</label><br>
+          <!-- email input with type="email" -->
+          <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+          <label for="subject">Subject:</label><br>
+          <!-- subject input text with maxlength-->
+          <input type="text" id="subject" name="subject" maxlength="30" placeholder="Subject" required><br><br>
+
+          <label for="message">Message:</label><br>
+          <!-- text box with placeholder -->
+          <textarea id="message" name="message" rows="5" cols="30" placeholder="Type your message..."
+            required></textarea><br><br>
+
+          <button type="submit">Send Message</button>
+          <!-- To submit the data collected through the form -->
+        </fieldset>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Contact me at: <a href="mailto:aiswarya@example.com">aiswarya@example.com</a></p>
+    <p>© 2025 Aiswarya Anand. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>

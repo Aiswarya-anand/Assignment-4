@@ -1,0 +1,260 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL */
+html {
+  scroll-behavior: smooth;
+}
+
+/*  FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #1e1e2f, #3a3a6a);
+  color: white;
+  font-size: 1rem;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+/* NAV LINKS */
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00d4ff;
+}
+
+/* SELF (FLEX) */
+.self {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px;
+}
+
+.self-text h1 {
+  font-size: 2.5rem;
+}
+
+.self img {
+  width: 250px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px black;
+  max-width: 100%;
+  height: auto;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* SKILLS (GRID) */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  background: #00d4ff;
+  color: black;
+}
+
+/* PROJECT DOMAINS (VERTICAL CENTER) */
+.domains-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.domain-card {
+  width: 50%;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  text-align: center;
+  margin: 15px auto;
+  transition: 0.3s;
+}
+
+.domain-card:hover {
+  background: #00d4ff;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* PROJECTS (GRID) */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px black;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #00d4ff;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  max-width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.contact-form button {
+  padding: 10px;
+  border: none;
+  background: #00d4ff;
+  color: black;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: white;
+}
+
+
+/* HAMBURGER ICON */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+  display: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* ========================= */
+/* 📱 MOBILE (≤768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .menu-icon {
+    display: block;
+    /* show hamburger */
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #222;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 15px;
+  }
+
+  .nav-links a {
+    margin: 10px 0;
+  }
+
+  /* SHOW MENU WHEN CLICKED */
+  #menu-toggle:checked+.menu-icon+.nav-links {
+    display: flex;
+  }
+
+  .navbar {
+    position: relative;
+  }
+}
+
+/* ========================= */
+/* 📱 TABLET (769px–1024px) */
+/* ========================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .self {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .domain-card {
+    width: 60%;
+  }
+}
